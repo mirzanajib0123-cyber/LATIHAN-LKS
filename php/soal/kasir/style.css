@@ -1,0 +1,136 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 20px;
+    color: #333;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    width: 420px;
+}
+
+h2 {
+    margin-top: 0;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.info-diskon {
+    font-size: 13px;
+    color: #555;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+th, td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+input[type="text"],
+input[type="number"] {
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.input-nama {
+    width: 95%;
+    margin: 5px 0 15px 0;
+}
+
+input[type="number"] {
+    width: 60px;
+}
+
+button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+/* Gaya Nota Pembayaran */
+.nota {
+    font-family: 'Courier New', Courier, monospace;
+    background: #fffdf7;
+    border: 1px dashed #333;
+    padding: 20px;
+    width: 360px;
+}
+
+.nota-header,
+.nota-footer {
+    text-align: center;
+}
+
+.nota-footer {
+    font-size: 12px;
+}
+
+.nota-info,
+.tabel-nota {
+    font-size: 13px;
+}
+
+.garis {
+    border-top: 1px dashed #333;
+    margin: 10px 0;
+}
+
+.kanan {
+    text-align: right;
+}
+
+.no-border {
+    border: none;
+}
+
+.item-nama {
+    border: none;
+    padding-bottom: 0;
+}
+
+.item-detail {
+    padding-top: 0;
+}
+
+.total-akhir {
+    border-top: 1px dashed #333;
+}
+
+input[type="number"].input-bayar {
+    width: 95%;
+    margin-top: 5px;
+}
+
+.peringatan-kurang {
+    border: none;
+    color: #d9534f;
+    font-weight: bold;
+    text-align: center;
+    padding-top: 8px;
+}
